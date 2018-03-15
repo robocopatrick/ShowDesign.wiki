@@ -1,6 +1,6 @@
 Welcome to the Show Design wiki!
 
-
+Getting started
 
 Geo-referencing
 
